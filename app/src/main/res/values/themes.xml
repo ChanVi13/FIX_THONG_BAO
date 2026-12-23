@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.NotiFixer" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#060B16</item>
+        <item name="android:navigationBarColor">#040710</item>
+        <item name="android:windowBackground">#060B16</item>
+    </style>
+</resources>
